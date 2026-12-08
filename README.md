@@ -11,12 +11,12 @@
 
 ## Установка
 
-**1. Расширение.** Скачайте [`ghost-0.2.2.vsix`](ghost-0.2.2.vsix) (кнопка «Download raw file» на странице файла). В VS Code: `Ctrl+Shift+X` → `...` вверху панели → **Install from VSIX...** → выберите файл.
+**1. Расширение.** Скачайте [`ghost-0.2.3.vsix`](ghost-0.2.3.vsix) (кнопка «Download raw file» на странице файла). В VS Code: `Ctrl+Shift+X` → `...` вверху панели → **Install from VSIX...** → выберите файл.
 
 Или из терминала:
 
 ```
-code --install-extension ghost-0.2.2.vsix
+code --install-extension ghost-0.2.3.vsix
 ```
 
 **2. Модель.** Нужен файл `.gguf`. Рекомендую **Qwen2.5-Coder-3B-Instruct, Q5_K_M** (~2,4 ГБ):
